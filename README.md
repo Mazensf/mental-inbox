@@ -86,4 +86,4 @@ Designed by Mazen Al-Safadi with ChatGPT, then reviewed separately by Claude and
 
 ## License
 
-No license has been chosen yet.
+Released under the [MIT License](LICENSE).
